@@ -1,0 +1,21 @@
+<div class="container">
+  <h2>Product Catalog</h2>
+  
+  <input 
+    type="text" 
+    [(ngModel)]="searchTerm" 
+    placeholder="Search products..."
+    class="search-input"
+  />
+
+  <div class="product-grid">
+    @for (product of filteredProducts; track product.id) {
+      <app-product-card 
+        [product]="product" 
+        (addToCart)="handleAddToCart($event)">
+      </app-product-card>
+    } @empty {
+      <p class="no-results">No products match your search.</p>
+    }
+  </div>
+</div>

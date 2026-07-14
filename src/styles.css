@@ -1,1 +1,8 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global reset and modern font setup */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: #f8fafc; /* Sleek, very light gray background */
+  color: #1e293b;
+  margin: 0;
+  padding: 40px 20px;
+}/* You can add global styles to this file, and also import other style files */

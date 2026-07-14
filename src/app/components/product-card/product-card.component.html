@@ -1,0 +1,21 @@
+<div class="product-card">
+  <div class="card-content">
+    <h3>{{ product.name }}</h3>
+    <span class="category">{{ product.category }}</span>
+    <p class="price">${{ product.price }}</p>
+    
+    <!-- Renders exactly one stock badge -->
+    @if (product.inStock) {
+      <span class="badge in-stock">In Stock</span>
+    } @else {
+      <span class="badge out-of-stock">Out of Stock</span>
+    }
+  </div>
+
+  <button 
+    (click)="onAddToCart()" 
+    [disabled]="!product.inStock"
+    class="btn-primary">
+    Add to Cart
+  </button>
+</div>
